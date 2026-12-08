@@ -1,0 +1,28 @@
+# Look and feel of the app (Streamlit theme)
+[theme]
+base = "light"
+primaryColor = "#5b47e0"            # buttons, sliders, selected items
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f3fb" # inputs, code blocks
+textColor = "#1d1b2f"
+linkColor = "#4b3bc4"
+borderColor = "#e7e5f4"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+font = "sans-serif"
+dataframeHeaderBackgroundColor = "#f4f3fb"
+
+[theme.sidebar]
+backgroundColor = "#f7f6fd"
+secondaryBackgroundColor = "#ffffff"
+
+[server]
+headless = true
+runOnSave = false
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = false
